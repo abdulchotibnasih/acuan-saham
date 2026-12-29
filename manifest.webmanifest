@@ -1,7 +1,7 @@
 {
   "name": "Acuan bisnis saham",
   "short_name": "Acuan Saham",
-  "description": "Alat disiplin pribadi untuk transaksi saham.",
+  "description": "Menahan keputusan beli saham yang terburu-buru.",
   "lang": "id",
   "id": "./",
   "start_url": "./",
@@ -29,8 +29,8 @@
   ],
   "shortcuts": [
     {
-      "name": "Saya tergoda beli",
-      "url": "./#tergoda",
+      "name": "Mau beli saham",
+      "url": "./#beli",
       "icons": [
         {
           "src": "icon-192.png",
@@ -39,8 +39,8 @@
       ]
     },
     {
-      "name": "Tiket beli",
-      "url": "./#tiket",
+      "name": "Saham saya",
+      "url": "./#saham",
       "icons": [
         {
           "src": "icon-192.png",
@@ -49,8 +49,8 @@
       ]
     },
     {
-      "name": "Posisi",
-      "url": "./#posisi",
+      "name": "Hasil saya",
+      "url": "./#hasil",
       "icons": [
         {
           "src": "icon-192.png",

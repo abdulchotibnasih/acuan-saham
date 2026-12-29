@@ -1,14 +1,16 @@
 # Acuan Bisnis Saham
 
-Alat disiplin pribadi untuk transaksi saham Indonesia. Tugasnya menahan keputusan impulsif sebelum jadi transaksi.
+Alat disiplin pribadi untuk transaksi saham Indonesia. Tugasnya menahan keputusan yang terburu-buru sebelum jadi transaksi.
 
-- **Palang** merah, kuning, atau hijau: hari ini boleh membeli atau tidak.
-- **Saya tergoda beli sekarang**: jeda 10 menit sebelum pilihan membeli muncul.
-- **Tiket beli**: semua syarat harus lolos. Lot, stop loss, dan rugi maksimal dihitung otomatis.
-- **Posisi**: keputusan per saham, dari harga penutupan yang Anda isi sekali sehari.
-- **Kunci otomatis** setelah rugi harian, mingguan, bulanan, atau total melewati batas, dan setelah beli tanpa tiket.
-- **Jurnal**: hasil sesuai rencana dipisah dari yang impulsif, lengkap dengan pemicunya.
-- **Acuan**: rencana usaha, kalkulator, strategi, aturan bursa, latihan, dan tanda kapan harus berhenti.
+Layar depannya hanya menjawab satu hal: hari ini boleh beli saham atau tidak. Di bawahnya ada tiga tombol:
+
+- **Mau beli saham:** lima pertanyaan singkat. Jawabannya "jangan dulu" beserta alasannya, atau "boleh" beserta jumlah lot, batas jual, dan tanggal jual paling lambat. Belinya selalu di hari bursa berikutnya.
+- **Saham saya:** tiap saham diberi satu tanda, yaitu biarkan, cek harganya, putuskan lagi, atau jual.
+- **Hasil saya:** hasil yang direncanakan dibandingkan dengan yang terburu-buru, dalam rupiah.
+
+Aplikasi menyuruh istirahat sendiri setelah rugi melewati batas, setelah tiga kali rugi berturut-turut, atau setelah membeli di luar rencana.
+
+**Versi lengkap** ada di bagian bawah layar depan: tiket beli dengan semua syaratnya, jurnal dan laporan bulanan, evaluasi mingguan, kalkulator, dua strategi yang sudah diuji, aturan bursa, dan latihan. Catatannya sama, hanya tampilannya yang berbeda.
 
 Aplikasi ini untuk pemakaian pribadi. Isinya riset, bukan rekomendasi beli atau jual.
 
@@ -23,7 +25,7 @@ GitHub Pages gratis untuk repo publik. Repo ini hanya berisi kode. Catatan trans
 
 ## Pasang di layar utama
 
-- **Android:** Chrome → menu titik tiga → **Tambahkan ke layar utama**. Tekan lama ikonnya untuk pintasan **Saya tergoda beli**.
+- **Android:** Chrome → menu titik tiga → **Tambahkan ke layar utama**. Tekan lama ikonnya untuk pintasan **Mau beli saham**.
 - **iPhone:** Safari → **Bagikan** → **Tambah ke Layar Utama**. Pasang dulu, baru isi catatan, karena aplikasi di layar utama menyimpan catatannya terpisah dari Safari.
 - **Laptop:** ikon pasang di ujung kolom alamat Chrome atau Edge.
 
@@ -31,14 +33,14 @@ Setelah dibuka sekali, aplikasi tetap jalan tanpa internet.
 
 ## Pindahkan catatan dari versi Claude
 
-1. Di versi Claude: **Acuan → Data → Simpan berkas**, atau **Salin teks cadangan**.
-2. Di versi ini: **Acuan → Sinkron → Pulihkan**, lalu pilih berkasnya atau tempel teksnya.
+1. Di versi Claude: **Pengaturan → Simpan salinan catatan → Simpan berkas**, atau **Salin teksnya**.
+2. Di versi ini: **Pengaturan → Ambil catatan dari salinan atau versi Claude**, lalu pilih berkasnya atau tempel teksnya.
 
 Setelah pindah, pakai satu versi saja supaya catatannya tidak terbelah.
 
 ## Sinkron HP dan laptop
 
-Buka **Acuan → Sinkron**.
+Buka **Pengaturan → Samakan HP dan laptop**.
 
 1. Buat token di https://github.com/settings/tokens/new?scopes=gist&description=Acuan%20Saham dengan izin **gist** saja. Token Disipling Arto juga bisa dipakai.
 2. Tempel tokennya, lalu buat kata sandi sinkron (minimal 10 karakter).
@@ -59,7 +61,8 @@ Cara kerjanya:
 
 ## Yang perlu diperbarui
 
-- Penutupan IHSG bawaan sampai 28 Desember 2026. Hari berikutnya diisi di aplikasi.
+- Penutupan IHSG bawaan sampai 29 Desember 2026. Hari berikutnya diisi di aplikasi, cukup angka terakhirnya. Kalau aplikasi lama tidak dibuka, beberapa angka di tengahnya ikut diminta.
+- Angka "dari 100 pembelian" dihitung dari data Februari 2025 sampai 23 Desember 2026.
 - Hari libur bursa sampai akhir 2027.
 - Batas ARB 7% berlaku sampai 30 Juni 2027.
 

@@ -5,7 +5,7 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; worker-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: blob:; manifest-src 'self'; connect-src 'self' https://api.github.com https://gist.githubusercontent.com; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Acuan bisnis saham</title>
-<meta name="description" content="Alat disiplin pribadi untuk transaksi saham: palang beli, tiket, posisi, jurnal, dan batas rugi.">
+<meta name="description" content="Menahan keputusan beli saham yang terburu-buru. Untuk pemakaian pribadi.">
 <meta name="robots" content="noindex,nofollow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -82,14 +82,44 @@ details{border-top:1px solid var(--garis)}details:last-of-type{border-bottom:1px
 .palang .teks{padding:34px 28px 124px}.palang .teks>*{max-width:430px}.palang svg{position:absolute;bottom:0;left:calc(max(0px,(100% - 1120px)/2) + 400px);width:100px;height:290px}
 dialog{margin:auto;border-radius:20px}.roti{bottom:30px}.tab{margin:0;padding:0}.balik{display:none}}
 @media(max-width:899px){.hanya-lebar{display:none}.palang svg{overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 10px);mask-image:linear-gradient(transparent,#000 10px)}.tab{gap:0}.tab button{padding:8px 10px}}
+/* versi ringkas */
+.kotak button:not([class*=utama],[class*=jadi],[class*=aksen]){background:var(--bg)}
+.utuh{white-space:nowrap}button.baris{width:100%;background:none;border-radius:0;font-weight:400;text-align:left;padding:12px 0;align-items:center}
+[hidden]{display:none!important}
+.atas div{min-height:55px}
+.atas #balik{display:flex;align-items:center;gap:2px;background:none;padding:4px 12px 4px 0;margin-left:-6px;font-size:17px;border-radius:10px}.atas #balik svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.tautan{background:none;padding:8px 2px;min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.palang #pf{margin-top:16px;display:flex;flex-wrap:wrap;gap:10px;max-width:440px}.palang #pf:empty{display:none}
+.palang #pf>button{min-height:52px;font-size:17px}.palang .utama{background:#15171c;color:#fff}.palang .samar{background:rgb(0 0 0/.2);color:inherit}.palang.w-kuning .samar{background:rgb(0 0 0/.1)}
+.palang a,.palang .tautan{color:inherit}.palang .satu input{background:#fff;color:#15171c;border-color:transparent}.palang .satu p{font-size:16px;margin:2px 0 0}
+.satu{display:grid;gap:6px;width:100%}.satu>label{font-size:16px}.satu>div{display:flex;gap:8px}.satu>div input{flex:1;min-height:52px;font-size:19px}.satu>div button{flex:none;min-height:52px}
+.satu>p{margin:2px 0 0;display:flex;flex-wrap:wrap;gap:0 20px;align-items:center}.satu>p a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;text-underline-offset:3px}
+.tiga{display:grid;gap:10px}
+.besar{display:flex;align-items:center;gap:16px;width:100%;min-height:80px;padding:14px 18px;border-radius:16px;text-align:left;font-size:16px;font-weight:400;line-height:1.35}.besar b{display:block;font-size:21px;line-height:1.2}.besar svg{width:32px;height:32px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.aturan3{list-style:none;margin:10px 0 0;padding:0;counter-reset:a;display:grid;gap:14px}.aturan3 li{counter-increment:a;display:grid;grid-template-columns:20px minmax(0,1fr);gap:12px}.aturan3 li::before{content:counter(a);font-weight:800;font-size:24px;line-height:1}
+.kaki{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin:0}
+.judul{font-size:30px;margin:0 0 6px}
+.tanya{display:grid;gap:16px}.tanya>h2{font-size:30px;margin:0}.tanya>p{margin:0}.tanya .nomor{color:var(--redup);font-weight:600;margin-bottom:-8px}
+.tanya label{font-size:16px}.tanya label input{min-height:54px;font-size:20px}.tanya>button{min-height:54px;font-size:18px}
+.pilihan{display:grid;gap:10px}.pilihan button{text-align:left;min-height:56px;padding:12px 16px;font-size:17px;font-weight:600;line-height:1.3}.pilihan button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.jawab{border-radius:18px;padding:22px 20px}.jawab h2{font-size:34px;margin:0}.jawab p{font-size:18px;margin:8px 0 0}
+.fakta{display:grid;gap:12px}.fakta p{margin:0;font-size:17px}.titik{display:block;width:100%;max-width:420px}.titik .u{fill:var(--tekshijau)}.titik .r{fill:none;stroke:var(--teksmerah);stroke-width:2.2}
+.tanda{padding:6px 14px;border-radius:99px;font-weight:800;font-size:15px;flex:none}
+.atasnya{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.atasnya h2{margin:0}
+.saham p{margin:0 0 6px}.saham .deret{margin-top:12px}.saham details{margin-top:12px;border-bottom:0}.saham details p{margin-bottom:10px}
+.grafik{display:grid;gap:20px}.batang>div{display:flex;justify-content:space-between;gap:12px;font-size:17px}.batang i{display:block;height:26px;border-radius:7px;margin:6px 0 5px;background:var(--ink)}.batang .buru{background:var(--merah)}
+.lipat summary{font-size:17px}.dalam{display:grid;gap:12px;padding:2px 0 20px}.dalam p{margin:0}.dalam>div>p{margin:0 0 10px}
+fieldset{border:0;margin:0;padding:0}legend{font-size:14px;font-weight:600;padding:0;margin-bottom:4px}.pilih{border:1.5px solid var(--garis);background:var(--bg)}.pilih[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.ringkas .menu{display:none}.ringkas main{padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}.ringkas .isi{max-width:640px;gap:26px}.ringkas .isi.dua{grid-template-columns:minmax(0,1fr)}.ringkas .roti{bottom:calc(24px + env(safe-area-inset-bottom,0px))}
+@media(min-width:900px){.atas div{padding:5px 28px}.ringkas:not([data-h=hari]) .atas div{max-width:640px}.ringkas .atas,.ringkas main{margin-left:0}.ringkas #h-hari{max-width:1120px}.ringkas .tiga{grid-template-columns:repeat(3,minmax(0,1fr))}.ringkas .aturan3{grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}}
 </style>
 </head>
-<body>
+<body class="ringkas">
 <noscript>Aplikasi ini butuh JavaScript.</noscript>
-<div class="atas"><div><b>Acuan bisnis saham</b><button id="lampu" data-a="ke" data-v="hari">Memuat</button></div></div>
+<div class="atas"><div><b id="nama">Acuan bisnis saham</b><button type="button" id="balik" data-a="rKembali" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><span></span></button><button type="button" id="lampu" data-a="ke" data-v="atur">Pengaturan</button></div></div>
 <main>
 <div id="v-hari" class="v">
-<div class="palang w-merah" id="palang"><div class="teks"><span id="ps">Memuat jam bursa</span><h1 id="pj">Palang turun</h1><p id="pt">Menghitung keadaan pasar.</p><ul id="pa"></ul></div>
+<div class="palang w-kuning" id="palang"><div class="teks"><span id="ps">&nbsp;</span><h1 id="pj">Sebentar</h1><p id="pt">Menghitung keadaan pasar.</p><ul id="pa"></ul><div id="pf"></div></div>
 <svg viewBox="0 0 100 290" preserveAspectRatio="xMinYMax meet" role="img" aria-label="Palang pintu kereta. Kereta di belakangnya bermuatan candlestick.">
 <defs><pattern id="bantal" x="10" y="202" width="80" height="8" patternUnits="userSpaceOnUse"><rect width="34" height="8" fill="#000" opacity=".3"/></pattern></defs><rect x="-1200" y="214" width="4200" height="76" fill="#000" opacity=".2"/><rect x="-1200" y="196" width="4200" height="6" fill="#000" opacity=".45"/><rect x="-1200" y="202" width="4200" height="8" fill="url(#bantal)"/>
 <g class="kereta" id="kereta"></g>
@@ -97,6 +127,10 @@ dialog{margin:auto;border-radius:20px}.roti{bottom:30px}.tab{margin:0;padding:0}
 <g class="lengan"><rect x="84" y="166" width="66" height="20" rx="4" fill="#15171c"/><g id="lengan"></g><circle cx="150" cy="176" r="15" fill="#15171c"/><circle cx="150" cy="176" r="5" fill="#fff"/></g>
 </svg></div>
 <div class="isi dua" id="h-hari"></div></div>
+<div id="v-beli" class="v" hidden><div class="isi" id="h-beli"></div></div>
+<div id="v-saham" class="v" hidden><div class="isi" id="h-saham"></div></div>
+<div id="v-hasil" class="v" hidden><div class="isi" id="h-hasil"></div></div>
+<div id="v-atur" class="v" hidden><div class="isi" id="h-atur"></div></div>
 <div id="v-tiket" class="v" hidden><div class="isi dua" id="h-tiket"></div></div>
 <div id="v-posisi" class="v" hidden><div class="isi" id="h-posisi"></div></div>
 <div id="v-jurnal" class="v" hidden><div class="isi" id="h-jurnal"></div></div>
@@ -111,6 +145,6 @@ dialog{margin:auto;border-radius:20px}.roti{bottom:30px}.tab{margin:0;padding:0}
 </nav>
 <dialog id="lembar" aria-labelledby="lj"></dialog>
 <div class="roti" id="roti" role="status" hidden></div>
-<script src="aplikasi.js?v=b48d431753"></script>
+<script src="aplikasi.js?v=ecd3e997cf"></script>
 </body>
 </html>

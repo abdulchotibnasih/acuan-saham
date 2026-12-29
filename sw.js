@@ -1,6 +1,6 @@
 // Membuat aplikasi bisa dibuka tanpa internet. Catatan dan sinkron tidak lewat sini.
-const SIMPANAN = 'acuan-saham-b48d431753';
-const BERKAS = ['./', 'aplikasi.js?v=b48d431753', 'font.woff2', 'manifest.webmanifest', 'icon.svg', 'icon-192.png'];
+const SIMPANAN = 'acuan-saham-ecd3e997cf';
+const BERKAS = ['./', 'aplikasi.js?v=ecd3e997cf', 'font.woff2', 'manifest.webmanifest', 'icon.svg', 'icon-192.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(SIMPANAN).then(c => c.addAll(BERKAS.map(u => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
